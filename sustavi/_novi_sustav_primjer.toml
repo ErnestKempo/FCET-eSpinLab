@@ -1,0 +1,87 @@
+# ============================================================================
+#  EXAMPLE OF A SYSTEM FILE: copy it, rename it and fill it in
+# ============================================================================
+# 1. Copy this file within the folder sustavi/ under a new name WITHOUT the leading "_",
+#    e.g. kitozan_3_octena.toml  (files whose name starts with "_" are not loaded).
+# 2. Replace the values below with yours and save the file.
+# 3. Check the file:   python provjeri_sustave.py kitozan_3_octena
+#    Then start the program again; the system appears in the list.
+#
+# Rules of writing: text goes in "quotes", decimal numbers use a point (0.15),
+# everything after # is a comment. A line that you do not need can be deleted
+# or turned into a comment with # in front.
+#
+# THE NUMBERS IN THIS FILE ARE ONLY AN ILLUSTRATION OF THE FORM (chitosan), NOT DATA.
+# ============================================================================
+
+naziv = "Chitosan 3 %, TFA:dichloromethane 7:3"   # REQUIRED: the name shown in the program
+redoslijed = 10                                   # optional: position in the list (smaller = higher)
+opis = "Example; all values are illustrative."    # optional: free note
+
+[polimer]
+naziv = "chitosan"            # optional, free text (manufacturer, Mw, degree of deacetylation ...)
+maseni_udio = 0.03            # REQUIRED: mass of polymer / mass of solution, 0–1 (3 % = 0.03)
+gustoca_g_cm3 = 1.4           # REQUIRED: density of the dry polymer (literature)
+# A blend of two polymers is entered as one: total mass fraction and the mean density.
+
+[otapala]
+# REQUIRED: solvent name = volume part (7 : 3 is written as 7 and 3). One to several solvents.
+# Solvents the program already knows: water, formic acid, acetic acid, DMF, DMSO,
+# dichloromethane, chloroform, acetone, ethanol, methanol, THF.
+# Any other solvent has to be described below in [nova_otapala."name"].
+"TFA" = 7
+"dichloromethane" = 3
+
+[nova_otapala."TFA"]
+# Only for a solvent the program does not know. Handbook values at 20–25 °C.
+smiles = "OC(=O)C(F)(F)F"     # REQUIRED: structure; PubChem, field "Canonical SMILES"
+gustoca = 1.489               # REQUIRED: g/cm³
+vreliste_C = 72.4             # REQUIRED: boiling point at 1 atm, °C
+napetost = 13.6               # REQUIRED: surface tension, mN/m
+viskoznost_mPas = 0.81        # REQUIRED: mPa·s
+# The next three are estimated from the structure if left out. The estimates are poor for
+# acids, alcohols and water, so enter them whenever a handbook value exists.
+dipol_D = 2.28                # dipole moment, D
+permitivnost = 8.55           # relative permittivity
+p25_kPa = 14.7                # vapor pressure at 25 °C, kPa
+
+[otopina]
+viskoznost_Pas = 0.6          # REQUIRED: solution viscosity, Pa·s (1000 mPa·s = 1 Pa·s); rheometer
+vodljivost_S_m = 0.2          # REQUIRED: conductivity, S/m (1 mS/cm = 0.1 S/m); conductivity meter
+relaksacija_ms = 2.0          # relaxation time, ms (CaBER); if left out, 2 ms is assumed
+# napetost_mN_m = 30.0        # surface tension of the solution; if left out, computed from the solvents
+# T_ref_C = 25.0              # temperature at which the viscosity was measured
+# Ea_viskoznosti_kJ = 20.0    # activation energy of flow (temperature dependence of the viscosity)
+
+[izvor]
+# Where each value comes from: "measured", "estimated", "literature". The program warns about
+# viscosity, conductivity and relaxation time that are not marked as "measured".
+viskoznost_Pas = "estimated"
+vodljivost_S_m = "estimated"
+relaksacija_ms = "estimated"
+
+[okolina]
+# Optional: laboratory conditions used as the starting values of the sliders.
+temperatura_C = 23.0
+vlaznost = 0.45               # relative humidity 0–1 (45 % = 0.45)
+
+[proces]
+# Optional: starting process conditions.
+napon_kV = 17.0
+udaljenost_cm = 13.5
+protok_uL_min = 16.0          # µL/min = 10⁻³ mL/min
+igla_G = 21                   # needle gauge G8–G30
+
+# [pokusi]
+# Optional: CSV table with experiments for calibration (path relative to the repository root).
+# Columns: run, napon_kV, udaljenost_cm, protok_1e-3_mL_min, sirina_cm, visina_cm
+# and optionally igla_G, temperatura_C, vlaznost_pct, maseni_udio_pct (sheet "3 Experiments" of the form).
+# datoteka = "data/kitozan.csv"
+
+# [kalibracija]
+# Calibration factors. Normally not written by hand:
+#   python kalibracija.py --sustav kitozan_3_octena --mreza k_naboj=0.1,0.3,1 k_otpor=0.05,0.15
+# finds the best combination and writes it here.
+# k_naboj = 0.15
+# k_otpor = 0.15
+# k_isparavanje = 1.0

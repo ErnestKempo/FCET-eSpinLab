@@ -1,0 +1,28 @@
+# Polymer/solvent system for the electrospinning simulator.
+# All keys are explained in _novi_sustav_primjer.toml.
+naziv = "PCL 12 %, formic:acetic acid 1:1"
+redoslijed = 1
+
+[polimer]
+naziv = "PCL"
+maseni_udio = 0.12            # mass of polymer / mass of solution
+gustoca_g_cm3 = 1.145
+
+[otapala]                     # volume parts
+"formic acid" = 1
+"acetic acid" = 1
+
+[otopina]
+viskoznost_Pas = 0.8         # at T_ref_C (25 °C)
+vodljivost_S_m = 5e-3
+relaksacija_ms = 2.0
+
+[izvor]
+# Order-of-magnitude estimates for similar systems; replace them with measured values
+# and change the entry to "measured".
+viskoznost_Pas = "estimated"
+vodljivost_S_m = "estimated"
+relaksacija_ms = "estimated"
+
+[pokusi]
+datoteka = "data/pcl.csv"      # experiments used by kalibracija.py

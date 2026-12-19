@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.nbi
+*.nbc
+.pytest_cache/
+.venv/
+venv/
+.spyproject/
+.ipynb_checkpoints/
+
+# Everything the scripts write (figures, tables, videos)
+rezultati/
+
+# JETSPIN is not distributed with this repository; see jetspin/README.md
+jetspin/izvorni_kod/
+jetspin/bin/
+
+# Operating system and editors
+.DS_Store
+Thumbs.db
+~$*
+.vscode/
+.idea/

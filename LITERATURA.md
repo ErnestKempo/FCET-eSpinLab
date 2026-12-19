@@ -1,0 +1,58 @@
+# Literature and the choice of model parameters
+
+## What the literature says about the importance of the parameters
+| Parameter | Effect | In the model |
+|---|---|---|
+| Polymer concentration / viscosity | strongest influence on the fiber diameter; too low gives droplets and beads | yes: viscosity, mass fraction, relaxation time |
+| Voltage | threshold for jet formation; a higher voltage stretches more, too high disrupts the cone | yes: critical voltage, field, current |
+| Flow rate | a higher flow rate gives thicker fibers and wet fibers | yes: inflow of volume |
+| Needle–collector distance | too small: the fibers arrive wet | yes: flight time, drying |
+| Conductivity | higher conductivity gives thinner fibers | yes: jet current |
+| Surface tension | voltage threshold; jet stability | yes |
+| Permittivity / dipole moment of the solvent | higher permittivity gives thinner fibers (PCL: Luo et al.) | yes: through the current |
+| Volatility (boiling point, vapor pressure) | fast drying gives thicker fibers and clogging; slow drying gives wet, fused fibers | yes: evaporation |
+| Temperature | changes viscosity and evaporation | yes |
+| Relative humidity | pores and roughness with hydrophobic polymers; slower drying in aqueous systems | partly (drying of water + index) |
+| Polymer molecular mass, chain entanglement | boundary between droplets, beads and fibers | no (suggested as the next step) |
+| Needle diameter | affects the voltage threshold | yes (critical voltage) |
+
+## Recommended parameters for the model (assessment)
+1. **Must be measured**: the solution viscosity (and its dependence on concentration), the conductivity, the surface tension.
+   These are the three quantities that determine the outcome in all reviews and models, and they are currently estimated.
+2. **From tables/RDKit**: boiling point, vapor pressure, permittivity, dipole moment, vapor diffusivity.
+3. **Environment**: it is worth recording the temperature and humidity with every experiment; without that their
+   influence cannot be calibrated.
+4. **To add later**: the molecular mass and an entanglement criterion (Shenoy et al. 2005) for the
+   droplet/bead/fiber boundary; a measurement of the jet current (it determines the charge directly and removes k_naboj).
+5. **Outputs for comparison**: besides the mat dimensions, measure the fiber diameter from SEM; it is a much more
+   sensitive check of the model than the mat size.
+
+## Sources
+Model and equations:
+- Lauricella, Pontrelli, Coluzza, Pisignano, Succi. JETSPIN: A specific-purpose open-source software for
+  simulations of nanofiber electrospinning. Comput. Phys. Commun. 197 (2015) 227–238. Code: github.com/nanojets/jetspin
+- Reneker, Yarin, Fong, Koombhongse. Bending instability of electrically charged liquid jets of polymer
+  solutions in electrospinning. J. Appl. Phys. 87 (2000) 4531.
+- Yarin, Koombhongse, Reneker. Bending instability in electrospinning of nanofibers. J. Appl. Phys. 89 (2001) 3018.
+- Fernández de la Mora, Loscertales. The current emitted by highly conducting Taylor cones. J. Fluid Mech. 260 (1994) 155.
+- Smith. The electrohydrodynamic atomization of liquids. IEEE Trans. Ind. Appl. IA-22 (1986) 527.
+- Taylor. Disintegration of water drops in an electric field. Proc. R. Soc. A 280 (1964) 383.
+- Fuller, Schettler, Giddings. Ind. Eng. Chem. 58 (1966) 18 (vapor diffusivity).
+
+Recent papers reviewed for the choice of parameters:
+- Roldán et al. FibreCastML: An Open Web Platform for Predicting Electrospun Nanofibre Diameter
+  Distributions. arXiv:2601.04873 (2026). 68 538 measurements from 1 778 papers; the solution concentration is
+  the dominant factor; the inputs are process parameters only.
+- Roldán, Reeves, Cooper, Andrews. Machine learning to predict morphology, topography and mechanical
+  properties of sustainable gelatin-based electrospun scaffolds. Sci. Rep. 14 (2024) 21017.
+  Gelatin in acetic acid/water/DMSO: the acetic acid fraction has the largest influence on morphology.
+- Zhao et al. Electrospun nanofibers and their application as sensors for healthcare.
+  Front. Bioeng. Biotechnol. 13 (2025) 1533367 (review of the influence of the parameters).
+- Zhang, Davoodi, Li, Liu, Wang, Huang. An empirical model to evaluate the effects of environmental humidity
+  on the formation of wrinkled, creased and porous fibre morphology from electrospinning. Sci. Rep. 10 (2020).
+  The ratio of the tendency of water to condense to the solvent vapor pressure (Antoine) determines pore formation.
+- Luo, Stride, Edirisinghe. Mapping the influence of solubility and dielectric constant on electrospinning
+  polycaprolactone solutions. Macromolecules 45 (2012) 4669.
+
+Note: the classic references (Reneker, Yarin, Taylor, Smith, de la Mora, Fuller, Luo) are given
+as they are usually cited; check the page numbers before publication.
