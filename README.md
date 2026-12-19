@@ -221,6 +221,9 @@ Citation data are in `CITATION.cff` (GitHub shows them under "Cite this reposito
 Authors: **Ernest Meštrović, Donna Danijela Dragun, Iva Rezić Meštrović, Karlo Krhlanko, Martina Jović**.
 Copyright (c) 2026 the authors.
 
+Affiliations: University of Zagreb Faculty of Chemical Engineering and Technology (E. Meštrović, D. D. Dragun,
+K. Krhlanko, M. Jović) and University of Zagreb Faculty of Textile Technology (I. Rezić Meštrović).
+
 The contents of this repository are released under the MIT license; the full text is in the `LICENSE` file. The
 code may be freely used, modified and shared provided the notice about the authors and the license is kept,
 without any warranty.
