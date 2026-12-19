@@ -1,12 +1,14 @@
-# Electrospinning simulation
+# FCET-eSpinLab
 
-A hybrid model: a statistical model (DoE/RSM, a replacement for Design-Expert) plus a physical jet model
+**FCET-eSpinLab** is an electrospinning simulation developed at the University of Zagreb Faculty of Chemical
+Engineering and Technology (FCET). It is a hybrid model: a statistical model (DoE/RSM, a replacement for
+Design-Expert) plus a physical jet model
 (the JETSPIN / Reneker–Yarin equations, written in Python) with an interactive visualization.
 
 ## Installation
 ```
-git clone https://github.com/<owner>/<repository>.git
-cd <repository>
+git clone https://github.com/ErnestKempo/FCET-eSpinLab.git
+cd FCET-eSpinLab
 python -m pip install -r requirements.txt
 ```
 Python 3.10 or newer is required. Numba compiles the model on the first run (about 20–40 s, then it is cached).

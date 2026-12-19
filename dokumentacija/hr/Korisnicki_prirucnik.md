@@ -1,5 +1,5 @@
 ---
-title: "Simulacija elektroispredanja"
+title: "FCET-eSpinLab: simulacija elektroispredanja"
 subtitle: "Korisnički priručnik"
 author: "Ernest Meštrović, Donna Danijela Dragun, Iva Rezić Meštrović, Karlo Krhlanko, Martina Jović"
 date: "Inačica dokumenta 1.0, 19. prosinca 2026."
@@ -11,7 +11,7 @@ toc-title: "Sadržaj"
 
 | | |
 |---|---|
-| Proizvod | Simulacija elektroispredanja (mapa repozitorija) |
+| Proizvod | FCET-eSpinLab (mapa repozitorija) |
 | Dokument | Korisnički priručnik |
 | Inačica dokumenta | 1.0 |
 | Datum izdanja | 19. prosinca 2026. |
@@ -30,7 +30,7 @@ toc-title: "Sadržaj"
 
 ## 1.1 Svrha i opseg
 
-Priručnik objašnjava kako instalirati program Simulacija elektroispredanja i kako se njime služiti: kako pokrenuti interaktivnu simulaciju, snimiti je, opisati novi sustav polimer/otapalo, prilagoditi statističke modele eksperimentalnim podatcima i usporediti fizikalni model s pokusima. Opisuje što korisnik radi i što program pritom prikazuje.
+Priručnik objašnjava kako instalirati program FCET-eSpinLab i kako se njime služiti: kako pokrenuti interaktivnu simulaciju, snimiti je, opisati novi sustav polimer/otapalo, prilagoditi statističke modele eksperimentalnim podatcima i usporediti fizikalni model s pokusima. Opisuje što korisnik radi i što program pritom prikazuje.
 
 Jednadžbe modela, njihov izvod i podrijetlo nisu predmet ovog priručnika. Dane su u dokumentu *Prikaz modela elektroispredanja* u mapi `dokumentacija/hr/`.
 
@@ -60,7 +60,7 @@ Korisničko sučelje, poruke i komentari u kodu na engleskom su jeziku. Zato su 
 
 ## 2.1 Što program radi
 
-Simulacija elektroispredanja povezuje dva modela procesa elektroispredanja.
+FCET-eSpinLab povezuje dva modela procesa elektroispredanja.
 
 1. **Fizikalni model mlaza** računa gibanje nabijenog mlaza od igle do mete. Mlaz je prikazan kao lanac perli povezanih viskoelastičnim elementima, na koje djeluju električno polje, odbijanje naboja, površinska napetost, gravitacija i otpor zraka, dok otapalo isparava, a nit očvršćuje. Model slijedi jednadžbe Renekera i Yarina u obliku u kojem ih koristi kod JETSPIN, uz proširenja za protok, struju mlaza, isparavanje otapala, Taylorov stožac i metu.
 2. **Statistički model** prilagođava kvadratne odzivne površine (DoE/RSM) izmjerenim dimenzijama sloja niti. Otvorena je zamjena za odgovarajuću funkciju programa Design-Expert.

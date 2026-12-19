@@ -1,4 +1,4 @@
-# Electrospinning simulation
+# FCET-eSpinLab: electrospinning simulation
 # Authors: Ernest Meštrović, Donna Danijela Dragun, Iva Rezić Meštrović, Karlo Krhlanko, Martina Jović
 # Copyright (c) 2026 Ernest Meštrović, Donna Danijela Dragun, Iva Rezić Meštrović, Karlo Krhlanko, Martina Jović
 # SPDX-License-Identifier: MIT
@@ -84,7 +84,7 @@ class Aplikacija:
         _ispisi_upozorenja(self.predlozak)
         self.fig = plt.figure(figsize=VELICINA)
         if self.fig.canvas.manager:
-            self.fig.canvas.manager.set_window_title("Electrospinning simulation")
+            self.fig.canvas.manager.set_window_title("FCET-eSpinLab: electrospinning simulation")
         self.prikaz = Prikaz(self.sustav, fig=self.fig, podrucje=(0.0, 0.27, 0.80, 0.73))
         self.pauza = False
         self._gradim = False

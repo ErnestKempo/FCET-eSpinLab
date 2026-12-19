@@ -1,4 +1,4 @@
-# Electrospinning simulation
+# FCET-eSpinLab: electrospinning simulation
 # Authors: Ernest Meštrović, Donna Danijela Dragun, Iva Rezić Meštrović, Karlo Krhlanko, Martina Jović
 # Copyright (c) 2026 Ernest Meštrović, Donna Danijela Dragun, Iva Rezić Meštrović, Karlo Krhlanko, Martina Jović
 # SPDX-License-Identifier: MIT

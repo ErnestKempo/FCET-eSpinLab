@@ -1,4 +1,4 @@
-# Polymer/solvent system for the electrospinning simulator.
+# Polymer/solvent system for FCET-eSpinLab (electrospinning simulation).
 # All keys are explained in _novi_sustav_primjer.toml.
 naziv = "PCL 10 %, DMSO:acetone 2:1"
 redoslijed = 2

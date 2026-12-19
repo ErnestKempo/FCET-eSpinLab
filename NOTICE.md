@@ -1,4 +1,4 @@
-# Notices
+# Notices (FCET-eSpinLab)
 
 The MIT license in `LICENSE` covers the Python code, the system files, the forms and the
 documentation in this repository.

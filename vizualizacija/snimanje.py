@@ -1,4 +1,4 @@
-# Electrospinning simulation
+# FCET-eSpinLab: electrospinning simulation
 # Authors: Ernest Meštrović, Donna Danijela Dragun, Iva Rezić Meštrović, Karlo Krhlanko, Martina Jović
 # Copyright (c) 2026 Ernest Meštrović, Donna Danijela Dragun, Iva Rezić Meštrović, Karlo Krhlanko, Martina Jović
 # SPDX-License-Identifier: MIT
@@ -91,7 +91,7 @@ def napravi_pisac(putanja, fps=20):
         if ffmpeg:
             mpl.rcParams["animation.ffmpeg_path"] = ffmpeg
             return _PisacMP4(fps=fps, codec="h264", bitrate=4000,
-                                metadata={"title": "Electrospinning simulation"}), putanja
+                                metadata={"title": "FCET-eSpinLab: electrospinning simulation"}), putanja
         print("Warning: ffmpeg not found, saving a GIF instead. For MP4 install: pip install imageio-ffmpeg")
         putanja = putanja.with_suffix(".gif")
     return _PisacGIF(fps=fps), putanja

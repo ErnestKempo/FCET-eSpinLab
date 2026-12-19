@@ -1,9 +1,9 @@
 {
-  "title": "Electrospinning simulation: a response-surface and bead-chain jet model",
+  "title": "FCET-eSpinLab: electrospinning simulation with a response-surface and bead-chain jet model",
   "upload_type": "software",
-  "description": "A hybrid model of electrospinning written in Python: a statistical model (design of experiments and quadratic response surfaces) and a physical model of the jet as a chain of viscoelastic beads after Reneker and Yarin and JETSPIN, extended with flow rate, jet current, solvent evaporation, solidification, air drag and the Taylor-cone threshold, with an interactive visualization.",
+  "description": "FCET-eSpinLab is a hybrid model of electrospinning written in Python: a statistical model (design of experiments and quadratic response surfaces) and a physical model of the jet as a chain of viscoelastic beads after Reneker and Yarin and JETSPIN, extended with flow rate, jet current, solvent evaporation, solidification, air drag and the Taylor-cone threshold, with an interactive visualization.",
   "creators": [
-    {"name": "Meštrović, Ernest"},
+    {"name": "Meštrović, Ernest", "affiliation": "University of Zagreb Faculty of Chemical Engineering and Technology"},
     {"name": "Dragun, Donna Danijela"},
     {"name": "Rezić Meštrović, Iva"},
     {"name": "Krhlanko, Karlo"},

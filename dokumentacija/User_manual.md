@@ -1,5 +1,5 @@
 ---
-title: "Electrospinning Simulation"
+title: "FCET-eSpinLab: Electrospinning Simulation"
 subtitle: "User Manual"
 author: "Ernest Meštrović, Donna Danijela Dragun, Iva Rezić Meštrović, Karlo Krhlanko, Martina Jović"
 date: "Document version 1.0, 19 December 2026"
@@ -10,7 +10,7 @@ lang: en
 
 | | |
 |---|---|
-| Product | Electrospinning Simulation (the repository folder) |
+| Product | FCET-eSpinLab (the repository folder) |
 | Document | User Manual |
 | Document version | 1.0 |
 | Date of issue | 19 December 2026 |
@@ -29,7 +29,7 @@ lang: en
 
 ## 1.1 Purpose and scope
 
-This manual explains how to install and operate the Electrospinning Simulation program: how to run the interactive simulation, record it, describe a new polymer/solvent system, fit statistical models to experimental data, and compare the physical model with experiments. It describes what the user does and what the program shows in response.
+This manual explains how to install and operate the FCET-eSpinLab program: how to run the interactive simulation, record it, describe a new polymer/solvent system, fit statistical models to experimental data, and compare the physical model with experiments. It describes what the user does and what the program shows in response.
 
 The equations of the model, their derivation and their origin are outside the scope of this manual. They are given in the document *Electrospinning model description* in the folder `dokumentacija/`.
 
@@ -59,7 +59,7 @@ The user interface, the messages and the comments in the code are in English. Th
 
 ## 2.1 What the program does
 
-Electrospinning Simulation combines two models of the electrospinning process.
+FCET-eSpinLab combines two models of the electrospinning process.
 
 1. **The physical jet model** computes the motion of the charged jet from the needle to the collector. The jet is represented as a chain of beads connected by viscoelastic elements and acted on by the electric field, the repulsion of charges, surface tension, gravity and air drag, while the solvent evaporates and the fiber solidifies. The model follows the equations of Reneker and Yarin as used in the JETSPIN code, with extensions for flow rate, jet current, solvent evaporation, the Taylor cone and the collector.
 2. **The statistical model** fits quadratic response surfaces (DoE/RSM) to measured dimensions of the fiber mat. It is an open replacement for the corresponding function of Design-Expert.

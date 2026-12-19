@@ -1,4 +1,4 @@
-# Electrospinning simulation
+# FCET-eSpinLab: electrospinning simulation
 # SPDX-License-Identifier: MIT
 """Automatic checks of the model. Run from the repository root with:  python -m pytest"""
 import os

@@ -1,4 +1,4 @@
-# Polymer/solvent system for the electrospinning simulator.
+# Polymer/solvent system for FCET-eSpinLab (electrospinning simulation).
 # All keys are explained in _novi_sustav_primjer.toml.
 naziv = "Gelatin 15 %, formic:acetic acid 1:1"
 redoslijed = 5
