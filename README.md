@@ -1,5 +1,7 @@
 # FCET-eSpinLab
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25426975.svg)](https://doi.org/10.5281/zenodo.25426975)
+
 **FCET-eSpinLab** is an electrospinning simulation developed at the University of Zagreb Faculty of Chemical
 Engineering and Technology (FCET). It is a hybrid model: a statistical model (DoE/RSM, a replacement for
 Design-Expert) plus a physical jet model
@@ -214,7 +216,9 @@ The scripts write everything (figures, tables, videos) to `rezultati/`, which is
 part of the repository.
 
 ## How to cite
-Citation data are in `CITATION.cff` (GitHub shows them under "Cite this repository"). Please also cite JETSPIN
+The program is archived on Zenodo. Cite it by the DOI of the version you used; version 1.0.0 is
+https://doi.org/10.5281/zenodo.25426976, and https://doi.org/10.5281/zenodo.25426975 always points to the latest
+version. Citation data are in `CITATION.cff` (GitHub shows them under "Cite this repository"). Please also cite JETSPIN
 (Lauricella et al., Comput. Phys. Commun. 197 (2015) 227–238), whose equations the jet model follows. The supplied PCL experiments (`data/pcl.csv`) are published in
 Dragun et al., Polymers 18 (2026) 1547, https://doi.org/10.3390/polym18121547; cite that paper when you use them.
 
