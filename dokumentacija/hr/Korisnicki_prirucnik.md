@@ -444,7 +444,7 @@ Upozorenje ne zaustavlja program. Ono govori koliko se rezultatima za taj sustav
 | Izostavljanje pokusa u kojima niti nisu nastale (odziv 0) | `python run_rsm.py --bez-nula` |
 | Uklanjanje članova koji nisu značajni (ovdje p > 0,1) | `python run_rsm.py --alpha 0.1` |
 
-Priloženi su skupovi `pcl`, `pcl_zelatina`, `zelatina` i `krhlanko_2025`. Njihovi su podatci u mapi `data/`.
+Priloženi su skupovi `pcl`, `pcl_zelatina`, `zelatina` i `krhlanko_2025`. Njihovi su podatci u mapi `data/`. Pokusi skupa `pcl` objavljeni su u radu D. D. Dragun i sur., *Polymers* 18 (2026) 1547, https://doi.org/10.3390/polym18121547.
 
 ## 9.2 Rezultati
 
@@ -679,7 +679,7 @@ Python kod (skripte i paketi `model/`, `rsm/` i `vizualizacija/`) objavljen je p
 
 Izvorni JETSPIN v1.22 (M. Lauricella, G. Pontrelli, I. Coluzza, D. Pisignano, S. Succi, *Comput. Phys. Commun.* 197 (2015) 227–238) zaseban je program pod licencom OSL-3.0 i nije priložen; vidi `jetspin/README.md` i `NOTICE.md`.
 
-Pri objavi rezultata dobivenih programom navedite program s autorima i gornji rad o JETSPIN-u. Preporučena formulacija za rad dana je u dokumentu *Prikaz modela elektroispredanja*.
+Pri objavi rezultata dobivenih programom navedite program s autorima i gornji rad o JETSPIN-u. Kad se koriste priloženi pokusi s PCL-om, navedite i rad u kojem su objavljeni: D. D. Dragun, K. Kuzman, M. Blažek, P. Popović, F. Radovanović-Perić, I. Rezić Meštrović, F. Faraguna, E. Meštrović, *Polymers* 18 (2026) 1547, https://doi.org/10.3390/polym18121547. Preporučena formulacija za rad dana je u dokumentu *Prikaz modela elektroispredanja*.
 
 Autori: Ernest Meštrović, Donna Danijela Dragun, Iva Rezić Meštrović, Karlo Krhlanko, Martina Jović. Copyright © 2026.
 

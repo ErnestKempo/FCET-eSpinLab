@@ -55,3 +55,28 @@ references:
     start: 227
     end: 238
     year: 2015
+  - type: article
+    title: "Electrospinning of Polycaprolactone Membranes Using Green Solvents for Organ-on-a-Chip Applications"
+    authors:
+      - family-names: Dragun
+        given-names: Donna Danijela
+      - family-names: Kuzman
+        given-names: Karla
+      - family-names: Blažek
+        given-names: Marta
+      - family-names: Popović
+        given-names: Petra
+      - family-names: Radovanović-Perić
+        given-names: Floren
+      - family-names: Rezić Meštrović
+        given-names: Iva
+      - family-names: Faraguna
+        given-names: Fabio
+      - family-names: Meštrović
+        given-names: Ernest
+    journal: "Polymers"
+    volume: 18
+    issue: 12
+    start: 1547
+    year: 2026
+    doi: "10.3390/polym18121547"

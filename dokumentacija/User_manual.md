@@ -443,7 +443,7 @@ A warning does not stop the program. It states how far the results for that syst
 | Leave out the experiments in which no fibers formed (response 0) | `python run_rsm.py --bez-nula` |
 | Remove non-significant terms (here p > 0.1) | `python run_rsm.py --alpha 0.1` |
 
-The supplied sets are `pcl`, `pcl_zelatina`, `zelatina` and `krhlanko_2025`. Their data are in the folder `data/`.
+The supplied sets are `pcl`, `pcl_zelatina`, `zelatina` and `krhlanko_2025`. Their data are in the folder `data/`. The experiments of the set `pcl` are published in D. D. Dragun et al., *Polymers* 18 (2026) 1547, https://doi.org/10.3390/polym18121547.
 
 ## 9.2 Results
 
@@ -679,7 +679,7 @@ The Python code (the scripts and the packages `model/`, `rsm/` and `vizualizacij
 
 The original JETSPIN v1.22 (M. Lauricella, G. Pontrelli, I. Coluzza, D. Pisignano, S. Succi, *Comput. Phys. Commun.* 197 (2015) 227–238) is a separate program under the OSL-3.0 license and is not included; see `jetspin/README.md` and `NOTICE.md`.
 
-When results obtained with the program are published, cite the program with its authors and the JETSPIN paper above. The recommended wording for a paper is given in the document *Electrospinning model description*.
+When results obtained with the program are published, cite the program with its authors and the JETSPIN paper above. When the supplied PCL experiments are used, also cite the paper in which they are published: D. D. Dragun, K. Kuzman, M. Blažek, P. Popović, F. Radovanović-Perić, I. Rezić Meštrović, F. Faraguna, E. Meštrović, *Polymers* 18 (2026) 1547, https://doi.org/10.3390/polym18121547. The recommended wording for a paper is given in the document *Electrospinning model description*.
 
 Authors: Ernest Meštrović, Donna Danijela Dragun, Iva Rezić Meštrović, Karlo Krhlanko, Martina Jović. Copyright © 2026.
 

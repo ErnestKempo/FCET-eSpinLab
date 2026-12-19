@@ -54,5 +54,21 @@ Recent papers reviewed for the choice of parameters:
 - Luo, Stride, Edirisinghe. Mapping the influence of solubility and dielectric constant on electrospinning
   polycaprolactone solutions. Macromolecules 45 (2012) 4669.
 
+Papers of the authors' group (experimental basis of the program):
+- Dragun, Kuzman, Blažek, Popović, Radovanović-Perić, Rezić Meštrović, Faraguna, Meštrović. Electrospinning of
+  Polycaprolactone Membranes Using Green Solvents for Organ-on-a-Chip Applications. Polymers 18 (12) (2026) 1547.
+  https://doi.org/10.3390/polym18121547. Source of the supplied PCL experiments (`data/pcl.csv`, system
+  `pcl_12_mravlja_octena`): 12 % PCL in formic : acetic acid 1:1, central composite design with 20 experiments;
+  the equation and R² in the paper agree with those computed by `run_rsm.py`. Fibers from this solvent pair are
+  thinner than those from dichloromethane : DMF (mean 247 nm against 394 nm), a value for checking the fiber
+  diameter of the physical model.
+- Rezić Meštrović, Somogyi Škoc, Dragun, Glagolić, Meštrović. Sustainable Solutions for Producing Advanced
+  Biopolymer Membranes—From Net-Zero Technology to Zero Waste. Polymers 17 (11) (2025) 1432.
+  https://doi.org/10.3390/polym17111432. The same approach (20 experiments, mat height and width) for 10 % PCL
+  in dichloromethane : DMF 9:1; an independent data set that is not yet among the supplied ones.
+- Somogyi Škoc, Meštrović, Mouthuy, Rezić. Synthesis, Characterization and Application of Advanced Antimicrobial
+  Electrospun Polymers. Polymers 16 (17) (2024) 2443. https://doi.org/10.3390/polym16172443. Application:
+  electrospun PCL as a carrier of antimicrobial nanoparticles; it does not analyze the process parameters.
+
 Note: the classic references (Reneker, Yarin, Taylor, Smith, de la Mora, Fuller, Luo) are given
 as they are usually cited; check the page numbers before publication.

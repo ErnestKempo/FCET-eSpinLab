@@ -215,7 +215,8 @@ part of the repository.
 
 ## How to cite
 Citation data are in `CITATION.cff` (GitHub shows them under "Cite this repository"). Please also cite JETSPIN
-(Lauricella et al., Comput. Phys. Commun. 197 (2015) 227–238), whose equations the jet model follows.
+(Lauricella et al., Comput. Phys. Commun. 197 (2015) 227–238), whose equations the jet model follows. The supplied PCL experiments (`data/pcl.csv`) are published in
+Dragun et al., Polymers 18 (2026) 1547, https://doi.org/10.3390/polym18121547; cite that paper when you use them.
 
 ## Authors and license
 Authors: **Ernest Meštrović, Donna Danijela Dragun, Iva Rezić Meštrović, Karlo Krhlanko, Martina Jović**.

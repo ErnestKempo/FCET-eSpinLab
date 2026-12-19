@@ -39,7 +39,8 @@ DATASETS = {
                  "udaljenost_cm": "Distance / cm",
                  "protok_1e-3_mL_min": "Flow rate / 10⁻³ mL/min"},
         odzivi={"sirina_cm": "Width / cm", "visina_cm": "Height / cm"},
-        izvor="KIV report by Blažek, Kuzman, Popović, Table 4",
+        izvor="KIV report by Blažek, Kuzman, Popović, Table 4; published in Dragun et al., "
+              "Polymers 18 (2026) 1547, https://doi.org/10.3390/polym18121547",
     ),
     "pcl_zelatina": Dataset(
         key="pcl_zelatina",

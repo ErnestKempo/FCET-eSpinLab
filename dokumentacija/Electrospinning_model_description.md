@@ -440,6 +440,8 @@ $$
 
 with $R^2$ = 0.851, adjusted $R^2$ = 0.716 and predicted $R^2$ = 0.000 ($F$ = 6.32, $p$ = 0.004). The voltage, the distance and their squares are significant. A predicted $R^2$ around zero (and negative for the height and for the Krhlanko set) means that the full quadratic model describes the measured points well but predicts new ones poorly; this should be stated in a paper. According to the record in `README.md`, the same equation as in Design-Expert was obtained for the Krhlanko 2025 set.
 
+**Published sources of the experiments.** The PCL set (12 % PCL in formic acid : acetic acid 1:1) is published in Dragun et al. [18]; the coded equation given there and its $R^2$ = 0.8505 and adjusted $R^2$ = 0.7160 agree, within rounding, with the equation above. That paper also compares the fibers from this solvent pair with fibers from dichloromethane : DMF (mean diameter 247 nm against 394 nm), which is the kind of SEM measurement against which the fiber diameter of the physical model should be checked. An earlier paper of the same group [19] applies the same approach (20 experiments, mat height and width as the responses) to 10 % PCL in dichloromethane : DMF 9:1, with the voltage from 6 to 17 kV, the distance from 7 to 13 cm and the flow rate from 10 to 17 × 10⁻³ mL/min, and reports a negative predicted $R^2$ (−0.51) for the height, in line with the remark above. Its table of experiments is not among the supplied data sets; it can be added in the way described in the user manual. Electrospun PCL as a carrier of antimicrobial nanoparticles, an application studied by the same group, is described in [20].
+
 # 7. Comparison of the physical model with the experiments and calibration (`kalibracija.py`)
 
 For each experiment in the table the jet is simulated for a given time (the first quarter of the deposit is discarded as a transient), the mat diameter (95 %) is computed and compared with the mean of the measured width and height and with the RSM prediction. The correlation, the mean model/experiment ratio and the RMSE are computed. The parameters that cannot be measured directly ($k_{naboj}$, $k_{otpor}$, $k_{isparavanje}$, field divergence, noise) are searched over a given grid, and the combination with the smallest RMSE is considered the best.
@@ -523,6 +525,8 @@ It is correct to say that this is a new implementation of the equations of the J
 
 JETSPIN's source code and executables are not distributed with this code; JETSPIN remains under its own license (OSL-3.0) and is cited as the source of the model.
 
+When the supplied PCL experiments (`data/pcl.csv`) are used, for the statistical model or for the comparison with the physical model, the paper in which they are published [18] should be cited as well.
+
 # 13. References
 
 1. D. H. Reneker, A. L. Yarin, H. Fong, S. Koombhongse, Bending instability of electrically charged liquid jets of polymer solutions in electrospinning, J. Appl. Phys. 87 (2000) 4531–4547.
@@ -542,5 +546,8 @@ JETSPIN's source code and executables are not distributed with this code; JETSPI
 15. F. M. White, Viscous Fluid Flow, McGraw-Hill (correlation for the drag coefficient of a cylinder).
 16. B. Zhang et al., An empirical model to evaluate the effects of environmental humidity on the formation of wrinkled, creased and porous fibre morphology from electrospinning, Sci. Rep. 10 (2020).
 17. JETSPIN User Manual, v1.22 (2017), distributed with JETSPIN (github.com/nanojets/jetspin).
+18. D. D. Dragun, K. Kuzman, M. Blažek, P. Popović, F. Radovanović-Perić, I. Rezić Meštrović, F. Faraguna, E. Meštrović, Electrospinning of polycaprolactone membranes using green solvents for organ-on-a-chip applications, Polymers 18 (12) (2026) 1547. https://doi.org/10.3390/polym18121547
+19. I. Rezić Meštrović, M. Somogyi Škoc, D. D. Dragun, P. Glagolić, E. Meštrović, Sustainable solutions for producing advanced biopolymer membranes—from net-zero technology to zero waste, Polymers 17 (11) (2025) 1432. https://doi.org/10.3390/polym17111432
+20. M. Somogyi Škoc, E. Meštrović, P.-A. Mouthuy, I. Rezić, Synthesis, characterization and application of advanced antimicrobial electrospun polymers, Polymers 16 (17) (2024) 2443. https://doi.org/10.3390/polym16172443
 
-References 1 to 3 and 7 to 11 are taken from the reference list of the JETSPIN manual. The page numbers of references 4 to 6, 9 and 12 to 16 were given from memory and should be checked before publication.
+References 1 to 3 and 7 to 11 are taken from the reference list of the JETSPIN manual. The page numbers of references 4 to 6, 9 and 12 to 16 were given from memory and should be checked before publication. References 18 to 20 are papers of the authors' group; their bibliographic data and DOIs were checked against the publisher's pages and PubMed Central on 19 December 2026.

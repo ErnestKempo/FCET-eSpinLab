@@ -438,6 +438,8 @@ $$
 
 s $R^2$ = 0,851, prilagođenim $R^2$ = 0,716 i predviđenim $R^2$ = 0,000 ($F$ = 6,32, $p$ = 0,004). Značajni su napon, udaljenost i njihovi kvadrati. Predviđeni $R^2$ oko nule (i negativan za visinu te za skup Krhlanko) znači da puni kvadratni model dobro opisuje izmjerene točke, ali slabo predviđa nove; to u radu treba navesti. Prema zapisu u `README.md`, za skup Krhlanko 2025 dobivena je ista jednadžba kao u Design-Expertu.
 
+**Objavljeni izvori pokusa.** Skup PCL (12 % PCL-a u smjesi mravlje i octene kiseline 1:1) objavljen je u radu Dragun i sur. [18]; ondje navedena kodirana jednadžba te $R^2$ = 0,8505 i prilagođeni $R^2$ = 0,7160 slažu se, do na zaokruživanje, s gornjom jednadžbom. U tom su radu vlakna iz toga para otapala uspoređena i s vlaknima iz smjese diklormetana i DMF-a (srednji promjer 247 nm prema 394 nm), a upravo je takvo mjerenje SEM-om ono s kojim treba usporediti promjer vlakna iz fizikalnog modela. Raniji rad iste skupine [19] primjenjuje isti pristup (20 pokusa, odzivi su visina i širina sloja) na 10 % PCL-a u smjesi diklormetana i DMF-a 9:1, uz napon od 6 do 17 kV, udaljenost od 7 do 13 cm i protok od 10 do 17 × 10⁻³ mL/min, i za visinu navodi negativan predviđeni $R^2$ (−0,51), što je u skladu s gornjom napomenom. Njegova tablica pokusa nije među priloženim skupovima podataka; može se dodati na način opisan u korisničkom priručniku. Elektroispredeni PCL kao nosač antimikrobnih nanočestica, primjena kojom se bavi ista skupina, opisan je u radu [20].
+
 # 7. Usporedba fizikalnog modela s pokusima i kalibracija (`kalibracija.py`)
 
 Za svaki pokus iz tablice simulira se mlaz zadano vrijeme (početna četvrtina depozita se odbacuje kao prijelazno razdoblje), izračuna promjer sloja (95 %) i usporedi sa srednjom vrijednošću izmjerene širine i visine te s predviđanjem RSM-a. Računaju se korelacija, srednji omjer model/pokus i RMSE. Parametri koji se ne mogu izravno izmjeriti ($k_{naboj}$, $k_{otpor}$, $k_{isparavanje}$, divergencija polja, šum) pretražuju se po zadanoj mreži, a najboljom se smatra kombinacija s najmanjim RMSE.
@@ -521,6 +523,8 @@ Ispravno je reći da je riječ o novoj implementaciji jednadžbi modela JETSPIN 
 
 JETSPIN-ov izvorni kod i izvršne datoteke ne isporučuju se s ovim kodom; JETSPIN ostaje pod vlastitom licencom (OSL-3.0) i navodi se kao izvor modela.
 
+Kad se koriste priloženi pokusi s PCL-om (`data/pcl.csv`), za statistički model ili za usporedbu s fizikalnim modelom, treba navesti i rad u kojem su objavljeni [18].
+
 # 13. Literatura
 
 1. D. H. Reneker, A. L. Yarin, H. Fong, S. Koombhongse, Bending instability of electrically charged liquid jets of polymer solutions in electrospinning, J. Appl. Phys. 87 (2000) 4531–4547.
@@ -540,5 +544,8 @@ JETSPIN-ov izvorni kod i izvršne datoteke ne isporučuju se s ovim kodom; JETSP
 15. F. M. White, Viscous Fluid Flow, McGraw-Hill (korelacija za koeficijent otpora cilindra).
 16. B. Zhang i sur., An empirical model to evaluate the effects of environmental humidity on the formation of wrinkled, creased and porous fibre morphology from electrospinning, Sci. Rep. 10 (2020).
 17. JETSPIN User Manual, v1.22 (2017), isporučuje se s JETSPIN-om (github.com/nanojets/jetspin).
+18. D. D. Dragun, K. Kuzman, M. Blažek, P. Popović, F. Radovanović-Perić, I. Rezić Meštrović, F. Faraguna, E. Meštrović, Electrospinning of polycaprolactone membranes using green solvents for organ-on-a-chip applications, Polymers 18 (12) (2026) 1547. https://doi.org/10.3390/polym18121547
+19. I. Rezić Meštrović, M. Somogyi Škoc, D. D. Dragun, P. Glagolić, E. Meštrović, Sustainable solutions for producing advanced biopolymer membranes—from net-zero technology to zero waste, Polymers 17 (11) (2025) 1432. https://doi.org/10.3390/polym17111432
+20. M. Somogyi Škoc, E. Meštrović, P.-A. Mouthuy, I. Rezić, Synthesis, characterization and application of advanced antimicrobial electrospun polymers, Polymers 16 (17) (2024) 2443. https://doi.org/10.3390/polym16172443
 
-Reference 1 do 3, 7 do 11 preuzete su iz popisa literature JETSPIN-ova priručnika. Brojeve stranica referenci 4 do 6, 9 i 12 do 16 naveo sam po sjećanju i treba ih provjeriti prije objave.
+Reference 1 do 3, 7 do 11 preuzete su iz popisa literature JETSPIN-ova priručnika. Brojeve stranica referenci 4 do 6, 9 i 12 do 16 naveo sam po sjećanju i treba ih provjeriti prije objave. Reference 18 do 20 radovi su skupine autora; njihove bibliografske podatke i DOI provjerio sam na stranicama izdavača i u bazi PubMed Central 19. prosinca 2026.
