@@ -4,7 +4,7 @@
   "description": "FCET-eSpinLab is a hybrid model of electrospinning written in Python: a statistical model (design of experiments and quadratic response surfaces) and a physical model of the jet as a chain of viscoelastic beads after Reneker and Yarin and JETSPIN, extended with flow rate, jet current, solvent evaporation, solidification, air drag and the Taylor-cone threshold, with an interactive visualization.",
   "creators": [
     {"name": "Meštrović, Ernest", "affiliation": "University of Zagreb Faculty of Chemical Engineering and Technology", "orcid": "0000-0003-1603-0856"},
-    {"name": "Dragun, Donna Danijela", "affiliation": "University of Zagreb Faculty of Chemical Engineering and Technology"},
+    {"name": "Dragun, Donna Danijela", "affiliation": "University of Zagreb Faculty of Chemical Engineering and Technology", "orcid": "0009-0005-6092-9430"},
     {"name": "Rezić Meštrović, Iva", "affiliation": "University of Zagreb Faculty of Textile Technology", "orcid": "0000-0002-1531-776X"},
     {"name": "Krhlanko, Karlo", "affiliation": "University of Zagreb Faculty of Chemical Engineering and Technology"},
     {"name": "Jović, Martina", "affiliation": "University of Zagreb Faculty of Chemical Engineering and Technology"}
