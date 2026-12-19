@@ -226,3 +226,7 @@ code may be freely used, modified and shared provided the notice about the autho
 without any warranty.
 
 The original JETSPIN (OSL-3.0) is a separate program by other authors and is not included; see `NOTICE.md`.
+
+## Use of AI tools
+The code and the documentation were developed with the assistance of Claude, an AI assistant made by Anthropic.
+The authors specified the model, checked the code and the results, and are responsible for the content.
